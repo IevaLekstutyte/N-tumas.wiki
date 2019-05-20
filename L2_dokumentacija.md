@@ -5,7 +5,7 @@ Projekto tikslas
 
 Veiklų įvestų į projekto valdymo įrankio aplinką (backlog) iškarpa 
 Backlog
-![](https://drive.google.com/file/d/1YEJJknUs9ctjjqlNsVl4RSxr69bJ4dOA/view?usp=sharing)
+https://drive.google.com/file/d/1YEJJknUs9ctjjqlNsVl4RSxr69bJ4dOA/view?usp=sharing
  
 
 
